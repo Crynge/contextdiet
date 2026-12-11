@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# your own audits may name private servers/projects
+contextdiet-report.md
+*-tools-dump.json
+!examples/sample/tools-dump.json

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextdiet"
+version = "0.2.0"
+description = "Audit the token budget of your coding agent: MCP tool descriptions, Agent Skills, and rules files."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Sameer Alam" }]
+keywords = ["mcp", "agent-skills", "tokens", "context", "claude-code", "cursor"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+dependencies = []
+
+[project.scripts]
+contextdiet = "contextdiet.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

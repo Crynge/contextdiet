@@ -1,0 +1,7 @@
+# Codex-style example (best-effort shape; check your client's docs)
+[mcp_servers.fake]
+command = "python3"
+args = ["examples/fake_mcp_server.py"]
+
+[mcp_servers.fake.env]
+EXAMPLE_API_KEY = "REPLACE_ME"

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fake": {
+      "command": "python3",
+      "args": ["examples/fake_mcp_server.py"],
+      "env": {"EXAMPLE_API_KEY": "REPLACE_ME"}
+    },
+    "remote-docs": {
+      "type": "http",
+      "url": "https://example.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "server": "fake",
+  "tools": [
+    {
+      "name": "search_codebase",
+      "description": "Search the entire codebase. Important consideration number 1: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 2: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 3: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 4: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 5: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 6: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 7: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 8: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 9: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 10: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 11: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 12: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 13: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 14: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 15: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 16: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 17: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 18: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 19: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 20: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 21: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 22: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 23: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible. Important consideration number 24: always think carefully about whether the query is specific enough before searching, and prefer narrow patterns over broad ones whenever possible.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The search query"
+          },
+          "path": {
+            "type": "string",
+            "description": "Directory to search in"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "read_file",
+      "description": "Read a file from disk and return its contents as text.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    },
+    {
+      "name": "read_file_contents",
+      "description": "Read a file from disk and return its contents as text.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    }
+  ]
+}
